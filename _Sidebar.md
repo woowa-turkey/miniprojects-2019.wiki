@@ -1,4 +1,4 @@
-### [Rule](https://github.com/woowa-turkey/miniprojects-2019/wiki/Rule#rule)
+### [팀 규칙](https://github.com/woowa-turkey/miniprojects-2019/wiki/Rule#rule)
 - [Basic](https://github.com/woowa-turkey/miniprojects-2019/wiki/Rule#basic)
 - [프론트](https://github.com/woowa-turkey/miniprojects-2019/wiki/Rule#%ED%94%84%EB%A1%A0%ED%8A%B8)
 - [커밋 메세지 전략](https://github.com/woowa-turkey/miniprojects-2019/wiki/Rule#commit-message)
