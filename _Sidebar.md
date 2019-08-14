@@ -7,3 +7,6 @@
 - [패키지 구조](https://github.com/woowa-turkey/miniprojects-2019/wiki/Rule#%ED%8C%A8%ED%82%A4%EC%A7%80-%EA%B5%AC%EC%A1%B0)
 - [메서드 컨벤션](https://github.com/woowa-turkey/miniprojects-2019/wiki/Rule#%EB%A9%94%EC%84%9C%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [코드리뷰](https://github.com/woowa-turkey/miniprojects-2019/wiki/Rule#%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0)
+
+### [회의록](https://github.com/woowa-turkey/miniprojects-2019/wiki/회의록)
+- [1주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#1%EC%A3%BC%EC%B0%A8)
