@@ -11,3 +11,5 @@
 
 # [회의록](https://github.com/woowa-turkey/miniprojects-2019/wiki/회의록)
 - [1주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#1%EC%A3%BC%EC%B0%A8)
+
+# [회고록](https://github.com/woowa-turkey/miniprojects-2019/wiki/회고록)
