@@ -7,3 +7,5 @@
 
 # [회의록](https://github.com/woowa-turkey/miniprojects-2019/wiki/회의록)
 - [1주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/회의록#1주차)
+
+# [회고록](https://github.com/woowa-turkey/miniprojects-2019/wiki/회고록)
