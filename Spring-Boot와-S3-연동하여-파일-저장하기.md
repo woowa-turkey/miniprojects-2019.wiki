@@ -1,4 +1,4 @@
-# Spring Boot와 S3 연동하여 파일 저장하기 
+# Spring Boot와 S3 연동하여 파일 저장하기
 
 ------
 ## S3 - Simple Storage Service
@@ -10,39 +10,39 @@
 ## Setting
 - build.gradle
     ```
-repositories {
-    mavenCentral()
-    maven { url 'https://repo.spring.io/snapshot' }
-}
-
-ext {
-    set('springCloudVersion', "Greenwich.BUILD-SNAPSHOT")
-}
-
-dependencies {
-    implementation 'org.springframework.cloud:spring-cloud-starter-aws'
-}
-
-dependencyManagement {
-    imports {
-        mavenBom "org.springframework.cloud:spring-cloud-dependencies:${springCloudVersion}"
+    repositories {
+        mavenCentral()
+        maven { url 'https://repo.spring.io/snapshot' }
     }
-}
+
+    ext {
+        set('springCloudVersion', "Greenwich.BUILD-SNAPSHOT")
+    }
+
+    dependencies {
+        implementation 'org.springframework.cloud:spring-cloud-starter-aws'
+    }
+
+    dependencyManagement {
+        imports {
+            mavenBom "org.springframework.cloud:spring-cloud-dependencies:${springCloudVersion}"
+        }
+    }
     ```
 
 - application.yml
     ```
-cloud:
-  aws:
-    stack:
-      auto: false
-    s3:
-      bucket: woowa-turkey
-    region:
-      static: ap-northeast-2
-    credentials:
-      accessKey: [발급받은 accessKey]
-      secretKey: [발급받은 secretKey]
+    cloud:
+    aws:
+        stack:
+        auto: false
+        s3:
+        bucket: woowa-turkey
+        region:
+        static: ap-northeast-2
+        credentials:
+        accessKey: [발급받은 accessKey]
+        secretKey: [발급받은 secretKey]
     ```
     프로젝트 배포시 기본으로 CloudFormation 구성을 시작하기 때문에 설정한 CloudFormation이 없으면 프로젝트 실행이 되지 않음. 해당 기능을 사용하지 않도록 false로 설정.
     (출처: https://private.tistory.com/76)
