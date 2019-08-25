@@ -16,6 +16,6 @@
 - [프론트에서 유저 정보 사용하기(LocalStorage)](https://github.com/woowa-turkey/miniprojects-2019/wiki/localstorage)
 - [Spring Boot와 S3 연동하여 파일 저장하기](https://github.com/woowa-turkey/miniprojects-2019/wiki/S3#spring-boot%EC%99%80-s3-%EC%97%B0%EB%8F%99%ED%95%98%EC%97%AC-%ED%8C%8C%EC%9D%BC-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
 
-# [경과](https://github.com/woowa-turkey/miniprojects-2019/wiki/Feature-List)
-- [1주차 기능 구현 목록](https://github.com/woowa-turkey/miniprojects-2019/wiki/1주차-기능-구현-목록)
-- [2주차 기능 구현 목록](https://github.com/woowa-turkey/miniprojects-2019/wiki/2주차-기능-구현-목록)
+# [기능 구현 목록](https://github.com/woowa-turkey/miniprojects-2019/wiki/Feature-List)
+- [1주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/1주차-기능-구현-목록)
+- [2주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/2주차-기능-구현-목록)
