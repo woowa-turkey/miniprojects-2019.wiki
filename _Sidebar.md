@@ -17,5 +17,8 @@
 - [2019.08.19 1주차 회고](https://github.com/woowa-turkey/miniprojects-2019/wiki/2019.08.19-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [2019.08.23 2주차 회고](https://github.com/woowa-turkey/miniprojects-2019/wiki/2019.08.23-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
+# 공유 노트
+- [AOP로 로그찍기](https://github.com/woowa-turkey/miniprojects-2019/wiki/AOP%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%B0%8D%EA%B8%B0)
+
 # 경과
 - [2주차 기능 구현 목록](https://github.com/woowa-turkey/miniprojects-2019/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EB%AA%A9%EB%A1%9D)
