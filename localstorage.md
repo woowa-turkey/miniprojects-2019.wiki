@@ -99,4 +99,4 @@ public String index(Map<String, Object> model) {
 ...
 ```
 
-### 결론 : js에서 쓸일이 많으니까 localstorage를 활용하는게 좋아보인다.
+### 결론 : js에서 사용할 일이 많은 정보는 localstorage를 활용, 단순히 view에 rendering하는 용도로만 사용할거라면 Model에 정보를 담아 넘겨주는 식으로 활용
