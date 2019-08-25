@@ -69,9 +69,9 @@ $.ajax({
 ````
 
 ## Model에 Session 정보 담아서 뷰에 랜더링하기
-- 장점
+- 장점 :
    view(html)에 바로 랜더링 가능하다
-- 단점
+- 단점 :
    외부 js 파일에 model정보를 바로 랜더링하는 것은 불가능하기 때문에 js에 적용이 불편하다.
    html 하단에서 랜더링해서 변수로 선언한 후에 순서를 맞춰 사용해야 한다. 
 
@@ -100,5 +100,6 @@ public String index(Map<String, Object> model) {
 ```
 
 ### 결론 : js에서 사용할 일이 많은 정보는 localstorage를 활용, 단순히 view에 rendering하는 용도로만 사용할거라면 Model에 정보를 담아 넘겨주는 식으로 활용
+
 
 - 참고 : [LocalStorage](https://javascript.info/localstorage)
