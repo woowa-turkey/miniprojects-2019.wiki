@@ -349,7 +349,7 @@ Around 방식으로 loggingForController pointcut을 사용한다는 의미이�
 
 `public Object controllerLogging(final ProceedingJoinPoint pjp) throws Throwable {`
 
-around 방식은 반드시 ProceedingJoinPoint를 첫번째 파라미터로 받는다. (받아야만한다)
+around 방식은 반드시 ProceedingJoinPoint를 첫번째 파라미터로 받아야만한다.
 
 ```java
 setLogger(pjp.getSignature().getDeclaringType());
