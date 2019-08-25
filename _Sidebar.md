@@ -1,5 +1,5 @@
 # [Feature List](https://github.com/woowa-turkey/miniprojects-2019/wiki/Feature-List)
-# [팀 규칙](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#팀-규칙)
+# [팀 규칙]
 - [Basic](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#basic)
 - [프론트](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#%ED%94%84%EB%A1%A0%ED%8A%B8)
 - [커밋 메세지 전략](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#commit-message)
