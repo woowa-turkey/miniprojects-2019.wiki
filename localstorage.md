@@ -106,7 +106,11 @@ public String index(Map<String, Object> model) {
 ...
 ```
 
-### 결론 : js에서 사용할 일이 많은 정보는 localstorage를 활용, 단순히 view에 rendering하는 용도로만 사용할거라면 Model에 정보를 담아 넘겨주는 식으로 활용
+### 결론
+
+js에서 사용할 일이 많은 정보는 localstorage를 활용
+
+단순히 view에 rendering하는 용도로만 사용할거라면 Model에 정보를 담아 넘겨주는 방식으로 활용
 
 
 - 참고 : [LocalStorage](https://javascript.info/localstorage)
