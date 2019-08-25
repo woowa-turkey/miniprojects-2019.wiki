@@ -85,7 +85,7 @@ Spring AOP에서는 다른 Aspect에서 Aspect의 타겟이 될 수 없다. 이�
 
 - within
 
-    특정 타입으로 한정하는 pointcut. 즉, 클래스와 인터페이스까지 지정하는 경우를 의미
+특정 타입으로 한정하는 pointcut. 즉, 클래스와 인터페이스까지 지정하는 경우를 의미
 
 ```java
         @Pointcut("within(edu.pkch.mvcedu.controller.*)")
@@ -93,19 +93,19 @@ Spring AOP에서는 다른 Aspect에서 Aspect의 타겟이 될 수 없다. 이�
         @Pointcut("within(edu.pkch.mvcedu.controller..)")
 ```
 
-    전자 pointcut은 **controller 패키지 아래의 클래스와 인터페이스**가 가진 모든 메서드를 매칭하는 반면 후자는 **controller 아래의 모든 하위 패키지까지** 범위를 확대한다.
+전자 pointcut은 **controller 패키지 아래의 클래스와 인터페이스**가 가진 모든 메서드를 매칭하는 반면 후자는 **controller 아래의 모든 하위 패키지까지** 범위를 확대한다.
 
 - @within
 
-    주어진 어노테이션을 사용하는 타입으로 선언된 메서드를 지칭
+주어진 어노테이션을 사용하는 타입으로 선언된 메서드를 지칭
 
 - this
 
-    **bean reference**가 this에서 주어진 인스턴스인 `join point`를 매칭
+**bean reference**가 this에서 주어진 인스턴스인 `join point`를 매칭
 
 - target
 
-    **target object**가 this에서 주어진 인스턴스인 `join point`를 매칭
+**target object**가 this에서 주어진 인스턴스인 `join point`를 매칭
 
 여기서 this와 target의 차이는 this는 **정의한 타입이 자기 자신일때**의 의미이고 target은 **정의한 타입을 부르는 object의 타입이** **일치하는 경우**를 의미한다.
 
@@ -113,11 +113,11 @@ this vs target 차이 : [https://stackoverflow.com/questions/11924685/spring-aop
 
 - @target
 
-    실행한 object의 클래스가 어노테이션에서 정의한 타입과 일치한 메서드를 지칭
+실행한 object의 클래스가 어노테이션에서 정의한 타입과 일치한 메서드를 지칭
 
 - args
 
-    인자가 주어진 타입의 인스턴스인 `join point`를 지칭
+인자가 주어진 타입의 인스턴스인 `join point`를 지칭
 
 ```java
         @Around("loggingForException() && args(exception)")
@@ -130,15 +130,15 @@ this vs target 차이 : [https://stackoverflow.com/questions/11924685/spring-aop
         }
 ```
 
-    위와 같이 args 표현식을 사용하여 해당 이름의 인자를 파라미터로 받을 수 있다.
+위와 같이 args 표현식을 사용하여 해당 이름의 인자를 파라미터로 받을 수 있다.
 
 - @args
 
-    실제 런타임에서 넘겨진 인자가 주어준 타입의 어노테이션을 가지는 `join point`를 지칭
+실제 런타임에서 넘겨진 인자가 주어준 타입의 어노테이션을 가지는 `join point`를 지칭
 
 - @annotation
 
-    주어진 어노테이션을 가지는 `join point`를 지칭
+주어진 어노테이션을 가지는 `join point`를 지칭
 
 > 위 지정자 중 `execution`과 `@annotation`을 가장 많이 씀
 
@@ -146,7 +146,7 @@ this vs target 차이 : [https://stackoverflow.com/questions/11924685/spring-aop
 
 - bean
 
-    지정한 빈 이름과 일치하는 `join point`를 지칭
+지정한 빈 이름과 일치하는 `join point`를 지칭
 
 위와 같이 지정한 `pointcut`은 `&&`(AND), `||`(OR), `!`(NOT) 과 같은 논리연산자와 조합하여 지정할 수 있다. 또한 `pointcut`을 조합한 또다른 `pointcut`을 지정할 수 있다.
 
