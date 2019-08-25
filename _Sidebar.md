@@ -1,7 +1,7 @@
-# 팀 규칙
-- [팀 문화](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-문화)
-- [개발 컨벤션](https://github.com/woowa-turkey/miniprojects-2019/wiki/개발-컨벤션)
-- [Git 컨벤션](https://github.com/woowa-turkey/miniprojects-2019/wiki/Git-컨벤션)
+# [팀 규칙](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙)
+- [팀 문화](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#팀-문화)
+- [개발 컨벤션](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#개발-컨벤션)
+- [Git 컨벤션](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#Git-컨벤션)
 
 # [회의록](https://github.com/woowa-turkey/miniprojects-2019/wiki/회의록)
 - [1주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#1%EC%A3%BC%EC%B0%A8)
