@@ -1,11 +1,21 @@
-# [팀규칙](https://github.com/woowa-turkey/miniprojects-2019/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99#%ED%8C%80-%EA%B7%9C%EC%B9%99)
-## [팀 문화](https://github.com/woowa-turkey/miniprojects-2019/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99#%ED%8C%80-%EB%AC%B8%ED%99%94)
-## [개발 규칙](https://github.com/woowa-turkey/miniprojects-2019/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99#%EA%B0%9C%EB%B0%9C)
-## [배포 방법](https://github.com/woowa-turkey/miniprojects-2019/wiki/%EB%B0%B0%ED%8F%AC-%EB%B0%A9%EB%B2%95)
-
-# [Feature List](https://github.com/woowa-turkey/miniprojects-2019/wiki/Feature-List)
+# [팀 규칙](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙)
+- [팀 문화](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#팀-문화)
+- [개발 컨벤션](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#개발-컨벤션)
+- [Git 컨벤션](https://github.com/woowa-turkey/miniprojects-2019/wiki/팀-규칙#Git-컨벤션)
 
 # [회의록](https://github.com/woowa-turkey/miniprojects-2019/wiki/회의록)
-- [1주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/회의록#1주차)
+- [1주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D#1%EC%A3%BC%EC%B0%A8)
+- [2주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/회의록#2주차)
 
 # [회고록](https://github.com/woowa-turkey/miniprojects-2019/wiki/회고록)
+- [1주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/2019.08.19-회고록)
+- [2주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/2019.08.23-회고록)
+
+# 공유 노트
+- [AOP로 로그찍기](https://github.com/woowa-turkey/miniprojects-2019/wiki/AOP%EB%A1%9C-%EB%A1%9C%EA%B7%B8%EC%B0%8D%EA%B8%B0)
+- [프론트에서 유저 정보 사용하기(LocalStorage)](https://github.com/woowa-turkey/miniprojects-2019/wiki/localstorage)
+- [Spring Boot와 S3 연동하여 파일 저장하기](https://github.com/woowa-turkey/miniprojects-2019/wiki/S3#spring-boot%EC%99%80-s3-%EC%97%B0%EB%8F%99%ED%95%98%EC%97%AC-%ED%8C%8C%EC%9D%BC-%EC%A0%80%EC%9E%A5%ED%95%98%EA%B8%B0)
+
+# [경과](https://github.com/woowa-turkey/miniprojects-2019/wiki/Feature-List)
+- [1주차 기능 구현 목록](https://github.com/woowa-turkey/miniprojects-2019/wiki/1주차-기능-구현-목록)
+- [2주차 기능 구현 목록](https://github.com/woowa-turkey/miniprojects-2019/wiki/2주차-기능-구현-목록)
