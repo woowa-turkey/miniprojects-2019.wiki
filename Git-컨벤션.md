@@ -4,21 +4,21 @@
 - 한글로 작성할 것!
 - 커밋 단위는 본인 방식대로 하되 추후 유동적으로 조정
 
-
+<br>
 
 ### 브랜치
 
 - git-flow 사용
 - 각자 개발한 결과를 develop에 PR 보냈을 때 코드리뷰 할 것, 모든 팀원이 Approve 한 경우 develop에 merge
 
-
+<br>
 
 ### 코드 리뷰
 
 - 참고 : http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html
 - 잘한 것에는 아낌없이 칭찬해주기
 
-
+<br>
 
 ### PR
 
@@ -32,7 +32,7 @@
   - 기본적으로 모든 팀원이 approve 하는 경우 merge
   - 단, 주말은 2명이 approve 한다면 merge 실행
 
-
+<br>
 
 ### 리뷰어 피드백
 
