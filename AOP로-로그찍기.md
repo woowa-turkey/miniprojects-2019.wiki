@@ -61,9 +61,9 @@ Spring AOP에서는 다른 Aspect에서 Aspect의 타겟이 될 수 없다. 이�
 
 - execution
 
-    접근제한자, 리턴타입, 인자타입, 클래스와 인터페이스, 메서드명, 파라미터 타입, 예외타입 등을 전부 조합가능한 지정자.
+접근제한자, 리턴타입, 인자타입, 클래스와 인터페이스, 메서드명, 파라미터 타입, 예외타입 등을 전부 조합가능한 지정자.
 
-    메서드 시그니처대로 `{접근제한자} {메서드 명} (파라미터 타입)` 과 같은 형태로 `@Pointcut`을 정의할 수 있다.
+메서드 시그니처대로 `{접근제한자} {메서드 명} (파라미터 타입)` 과 같은 형태로 `@Pointcut`을 정의할 수 있다.
 
 ```java
         @Pointcut("execution(* edu.pkch.mvcedu.controller.*.* (..))")
@@ -328,6 +328,7 @@ public class LoggingAspect {
 
 ## 1
 `execution(* com.wootecobook.turkey.*.controller..*Controller.*(..))`
+
 execution AOP 표현식으로 com.wootecobook.turkey 패키지 아래의 (한 뎁스 아래의 패키지 모두) 모든 패키지 에서 controller 패키지의 하위 모든 패키지에 있는 `Controller`로 끝나는 클래스의 모든 메서드를 대상으로 지정하겠다는 의미이다. 이때 `(..)`로 파라미터의 갯수, 종류는 상관없음을 표시하였다.
 
 ※ 참고
@@ -338,13 +339,16 @@ execution AOP 표현식으로 com.wootecobook.turkey 패키지 아래의 (한 �
 
 ## 2. 
 `execution(* com.wootecobook.turkey..*Advice.*handleException(..))`
+
 위와 비슷한 방식으로 이해
 
 ## 3.
 `@Around("loggingForController()")`
+
 Around 방식으로 loggingForController pointcut을 사용한다는 의미이다.
 
 `public Object controllerLogging(final ProceedingJoinPoint pjp) throws Throwable {`
+
 around 방식은 반드시 ProceedingJoinPoint를 첫번째 파라미터로 받는다. (받아야만한다)
 
 ```java
@@ -353,6 +357,7 @@ log.info("request by {}, args: {} ", pjp.getSignature(), pjp.getArgs());
 Object requestResult = pjp.proceed();
 log.info("response {}", requestResult);
 ```
+
 setLogger는 해당 컨트롤러의 class를 Logger에서 표시하기 위해 사용한다.
 `ProceedingJoinPoint`에는 호출되는 메서드에 대한 시그니처 정보, 인자, 불리는 메서드의 소스코드 위치 등의 정보를 가지고 있다.
 
@@ -362,13 +367,16 @@ Around 방식에서 Aspect의 대상이 되는 메서드의 호출은 `Proceedin
 위 예시에서 요청과 응답에 대한 로그를 작성하기 위해 proceed 전후로 `log.info`로 로그를 작성하고 있다.
 
 `return requestResult;`
+
 마지막으로 `ProceedingJoinPoint.proceed`메서드의 결과를 반환해야 해당 메서드의 결과가 제대로 반환된다.
 
 ## 4.
 위 3번 예시와 대부분 비슷하다. 다만 `args`를 사용한 점이 다르다.
 
 `@Around("loggingForException() && args(exception)")`
+
 마찬가지로 Around 방식을 사용했다. 2번의 `loggingForException` 포인트컷을 사용하면서 하나의 조건을 더 주었다. args로 `exception`이라는 인자를 가지는 메서드를 대상으로 지정하였다.
 
-이렇게 args를 사용하면 인자로 해당 exception 인자를 Aspect에서도 사용할 수 있다.
 `public Object exceptionLogging(final ProceedingJoinPoint pjp, Exception exception) throws Throwable {`
+
+이렇게 args를 사용하면 인자로 해당 exception 인자를 Aspect에서도 사용할 수 있다.
