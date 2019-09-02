@@ -20,3 +20,4 @@
 # [기능 구현 목록](https://github.com/woowa-turkey/miniprojects-2019/wiki/Feature-List)
 - [1주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/1주차-기능-구현-목록)
 - [2주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/2주차-기능-구현-목록)
+- [3주차](https://github.com/woowa-turkey/miniprojects-2019/wiki/3주차-기능-구현-목록)
