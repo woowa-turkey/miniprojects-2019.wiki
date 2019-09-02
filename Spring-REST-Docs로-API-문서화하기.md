@@ -132,7 +132,7 @@ public void setUp(RestDocumentationContextProvider restDocumentation) {
 
 # API 문서화
 
-Spring REST Docs에서는 요청 Parameter, Path Parameter 요청/응답 헤더, 요청/응답 fields (application/json), 요청/응답 parts (multipart/form-data) 등에 대한 문서화를 제공한다.
+Spring REST Docs에서는 요청 Parameter, Path Parameter 요청/응답 헤더, 요청/응답 fields (application/json), 요청parts (multipart/form-data) 등에 대한 문서화를 제공한다.
 
 ## Basic
 
@@ -186,4 +186,59 @@ pathParameters에서 오류가 많이 났던 부분은 parameterWithName의 인�
 
 ## Request Parameter
 
+form 데이터를 보내거나 쿼리스트링을 포함하여 요청하는 경우 요청 파라미터도 같이 전달한다. 이 부분에 대한 문서화도 Spring REST Docs에서 requestParameters로 지원한다.
 
+```java
+requestParameters(
+    parameterWithName("page").description("페이지 번호")
+),
+// ...
+```
+pathParameters와 마찬가지로 parameterWithName 메서드로 문서화를 지원한다.
+
+## Request / Response Payload (`MediaType.APPLICATION_JSON`)
+
+Json 형식으로 요청을 주고 받는 경우는 각각 requestFields, respnseFields 메서드로 문서화해야한다.
+
+```java
+document("post/create", responseFields(
+            fieldWithPath("id").description("글의 고유 id"),
+            fieldWithPath("contents.contents").description("글의 내용"),
+            fieldWithPath("createdAt").description("글 작성 일자"),
+            fieldWithPath("updatedAt").description("글 수정 일자"),
+            fieldWithPath("totalComment").description("글에 달린 댓글의 총 갯수"))
+)
+// ...
+```
+requestFields와 responseFields는 fieldWithPath 메서드로 Json의 각 필드를 문서화할 수 있다.
+
+> Request도 마찬가지로 fieldWithPath로 문서화를 한다.
+
+## request Parts
+
+multipart/form-data로 요청을 보내는 경우는 requestFields로 문서화할 수 없다. 이 경우는 requestParts 메서드로 문서화해야한다.
+
+```java
+requestParts(
+    partWithName("contents").description("글의 내용"),
+    partWithName("files").optional().description("글과 함께 업로드하는 사진 또는 동영상, 여러장 가능"),
+    partWithName("receiver").optional().description("다른 유저에게 글쓰는 경우, 해당 유저의 id")
+),
+// ...
+```
+requestParts에서는 partWithName으로 각 필드를 문서화한다.
+
+## Relaxed Mode
+
+현재까지 알아본 문서화 메서드는 사용했을 때 문서화하지 않은 필드가 있거나 실제 필드에 없는 필드를 문서화한 경우 테스트가 깨져버린다. 이때 전자의 문제를 막을 수 있는 방법을 제공해준다. 바로 Relaxed Mode를 사용하는 것이다.
+
+링크, 파라미터, Json 형식에서 필드, multipart에서 part에 대해 실제로 존재하는 필드에 문서화를 하지 않아도 되는 모드를 relax mode라고 한다. 단, 없는 필드를 문서화하는 경우는 테스트가 실패하게 된다.
+
+# 생성한 Snippets으로 Html 문서 만들기
+Gradle에서는 `src/docs/*.adoc` 형식으로 문서화할 수 있다. 원하는 이름의 `.adoc`을 만들면 해당 이름의 Html로 변환된다.
+
+만약 `index.adoc`으로 만들면 `index.html`이 만들어지고 `api-guide.adoc`으로 만들면 `api-guide.html`이 만들어진다. Spring Boot에서는 정적자원에 대한 접근을 제공해주므로 각각 `/docs/index.html`과 `/docs/api-guide.html`로 접근할 수 있다.
+
+asciidoc 사용법: [https://narusas.github.io/2018/03/21/Asciidoc-basic.html](https://narusas.github.io/2018/03/21/Asciidoc-basic.html)
+
+참고: [https://jojoldu.tistory.com/294](https://jojoldu.tistory.com/294)
