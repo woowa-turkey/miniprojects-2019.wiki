@@ -64,6 +64,12 @@ bootJar {
 }
 ```
 
+참고로 공식문서는 JDK 8을 기반으로 설명하고 있다. JDK 8에서는 `org.asciidoctor.convert` 버전이 `1.5.3`이여도 충분하지만 그 이상의 JDK에서는 위 convert 플러그인으로는 다음과 같은 오류가 난다.
+
+![캡처](https://user-images.githubusercontent.com/30178507/64117756-f80cf080-cdd0-11e9-8ec0-f2144b0ca738.PNG)
+
+그 이상의 버전에서는 최근에 나온 `1.5.7`버전을 사용해야하는 듯 하다.
+
 ## WebTestClient Setting
 
 ```java
@@ -122,4 +128,6 @@ public void setUp(RestDocumentationContextProvider restDocumentation) {
 ```
 
 > 위 예시는 webTestClient가 naver에 바인딩 될 것이다.
+
+# API 문서화
 
