@@ -156,5 +156,34 @@ WebTestClient에서는 위 예시처럼 consumeWith 메서드의 인자로 `docu
 
 기본적으로 `curl-request.adoc`, `http-request.adoc`, `http-response.adoc`, `httpie-request.adoc`, `request-body.adoc`, `response-body.adoc`의 6가지 문서가 생성된다. 그 외 다른 문서들은 문서화하기에 따라서 추가로 생성될 수 있다.
 
+> 링크 문서화는 우리 프로젝트에서는 사용하지 않았으므로 따로 작성하지 않음. 링크 문서화는 아래 링크를 참조
+
+[https://docs.spring.io/spring-restdocs/docs/2.0.3.RELEASE/reference/html5/#documenting-your-api-hypermedia](https://docs.spring.io/spring-restdocs/docs/2.0.3.RELEASE/reference/html5/#documenting-your-api-hypermedia)
+
 ## Path Parameter
+
+`PathVariable`로 받는 URI 변수를 Path Parameter라고 하며 이에 대한 문서화 `pathParameters()` 메서드로 지원한다.
+
+```java
+// ...
+        PostResponse postResponse = webTestClient.get().uri(POST_URL + "/{postId}", postId)
+                .exchange()
+                .expectStatus().isOk()
+                .expectBody()
+                .consumeWith(document("post",
+                        pathParameters(
+                                parameterWithName("postId").description("수정할 Post의 id")
+                        ),
+                 // ...
+                )
+// ...
+```
+위 예시처럼 document의 두번째 인자로 pathParameters를 사용하여 문서화 할 수 있다. pathParameters의 인자는 `parameterWithName()`을 사용한다.
+
+### 주의점
+
+pathParameters에서 오류가 많이 났던 부분은 parameterWithName의 인자가 실제 컨트롤러에서 설정한 id값을 사용해야한다고 생각했기 때문이다. pathParameters는 현재 테스트하고 있는 uri에서 설정한 id 변수명을 사용해서 문서화해야한다.
+
+## Request Parameter
+
 
