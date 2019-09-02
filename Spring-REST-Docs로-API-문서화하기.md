@@ -132,3 +132,29 @@ public void setUp(RestDocumentationContextProvider restDocumentation) {
 
 # API 문서화
 
+Spring REST Docs에서는 요청 Parameter, Path Parameter 요청/응답 헤더, 요청/응답 fields (application/json), 요청/응답 parts (multipart/form-data) 등에 대한 문서화를 제공한다.
+
+## Basic
+
+기본적으로 `document()` 메서드를 통해 요청에 대한 문서화를 할 수 있다.
+
+```java
+this.webTestClient.get().uri("/").accept(MediaType.APPLICATION_JSON) 
+		.exchange().expectStatus().isOk() 
+		.expectBody().consumeWith(document("index"));
+```
+WebTestClient에서는 위 예시처럼 consumeWith 메서드의 인자로 `document()`를 제공한다. `document`메서드의 첫번째 인자는 문서화 할 snippets이 담길 폴더의 이름이며 두번째 인자는 Snippets이 들어온다.
+
+위 예시처럼 document를 index로 문서화하면 다음 6가지 snippets이 생성된다.
+
+- `<output-directory>/index/curl-request.adoc`
+- `<output-directory>/index/http-request.adoc`
+- `<output-directory>/index/http-response.adoc`
+- `<output-directory>/index/httpie-request.adoc`
+- `<output-directory>/index/request-body.adoc`
+- `<output-directory>/index/response-body.adoc`
+
+기본적으로 `curl-request.adoc`, `http-request.adoc`, `http-response.adoc`, `httpie-request.adoc`, `request-body.adoc`, `response-body.adoc`의 6가지 문서가 생성된다. 그 외 다른 문서들은 문서화하기에 따라서 추가로 생성될 수 있다.
+
+## Path Parameter
+
