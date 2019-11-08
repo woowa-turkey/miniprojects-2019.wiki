@@ -179,6 +179,8 @@ login2에서 유저가 login상태이면 logoutAt을 갱신하고 login한다.
 
 login1 session timeout일때  logout 상태이면 logoutAt을 갱신하지 않는다.(logout할때 logout 상태이면 logoutAt을 갱신하지 않는다.)
 
+login 시간이 30 분 안쪽이면 session timeout으로는 logoutAt을 갱신하지 않는다.
+
 ``` java
 // LoginService
 public UserSession login(final LoginRequest loginRequest) {
